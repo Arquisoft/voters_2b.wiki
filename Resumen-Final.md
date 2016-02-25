@@ -7,7 +7,9 @@
 
 ## 1. Funcionalidades disponibles:
 * Consulta de la información del votante, pudiendo realizar la petición en formato: XML, HTML o JSON.
+
 * Cambio de constraseña del votante realizando la petición en JSON.
+
 * Aviso de errores en formato JSON, excepto el caso en el que la petición haya sido en formulada en HTML.
 
   ## Consulta de la información en JSON
