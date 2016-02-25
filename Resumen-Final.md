@@ -15,6 +15,6 @@
   ## Consulta de la información en JSON
 Se puede realizar peticiones de votantes a traves de la dirección:
 `<URIServicioWeb>/user`
-Empleando una extensión web (ej. RESTClient en Firefox) se podría consultar con:
+* Ej.Empleando una extensión web (como puede ser RESTClient en Firefox o Advanced Rest Client) se podría consultar con:
 `{"email": email, "password": password}` en la dirección  
   ## Consulta de la información en HTML
