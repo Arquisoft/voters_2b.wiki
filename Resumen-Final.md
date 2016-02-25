@@ -22,7 +22,7 @@ Se deben realizar peticiones de votantes con esta estructura `{"email": email, "
 
   ### Consulta de la información en HTML
 
-    <h1>Login</h1>
+       <h1>Login</h1>
    <form action="validarse" method="post">
  	<table align="left">
     	<tr> 
