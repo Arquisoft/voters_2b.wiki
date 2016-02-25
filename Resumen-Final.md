@@ -10,6 +10,6 @@
 * Cambio de constraseña del votante realizando la petición en JSON.
 * Aviso de errores en formato JSON, excepto el caso en el que la petición haya sido en formulada en HTML.
 
-## 2. Consulta de la información en JSON
+## Consulta de la información en JSON
 
-## 3. Consulta de la información en HTML
+## Consulta de la información en HTML
