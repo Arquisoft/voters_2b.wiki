@@ -37,4 +37,5 @@ Se deben realizar peticiones de votantes con esta estructura `{"email": email, "
 	    	<td><input type="submit"  value="Send"/></td>
       	</tr>
       </table>
+
   </form>``
