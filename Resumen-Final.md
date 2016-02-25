@@ -15,7 +15,7 @@
   ### Consulta de la información en JSON
 Se deben realizar peticiones de votantes con esta estructura `{"email": email, "password": password}` a traves de la dirección:
 `<URIServicioWeb>/user`
- *  Ej. Empleando una extensión web (como puede ser RESTClient en Firefox o Advanced Rest Client en Chrome)
+ *  Ej. Empleando una extensión web (como puede ser RESTClient en Firefox o Advanced Rest Client en Chrome).
 La respuesta será un mensaje JSON con la siguiente estructura: `{\"email\":\"alf@hotmail.com\",\"name\":\"Alfonso\",\"nif\":\"455846\",\"poolingState\":1}`
 
   ### Consulta de la información en HTML
