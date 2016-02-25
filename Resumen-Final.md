@@ -13,6 +13,8 @@
 * Aviso de errores en formato JSON, excepto el caso en el que la petición haya sido en formulada en HTML.
 
   ## Consulta de la información en JSON
-Empleando una extensión web(ej. RESTClient en Firefox) se podría consultar con:
-`{"email": email, "password": password}`
+Se puede realizar peticiones de votantes a traves de la dirección:
+`<URIServicioWeb>/user`
+Empleando una extensión web (ej. RESTClient en Firefox) se podría consultar con:
+`{"email": email, "password": password}` en la dirección  
   ## Consulta de la información en HTML
