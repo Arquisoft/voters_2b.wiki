@@ -21,6 +21,6 @@ Se deben realizar peticiones de votantes con esta estructura `{"email": email, "
   `{\"email\":\"ej@mail.com\",\"name\":\"Alfonso\",\"nif\":\"455846\",\"poolingState\":1}`.
 
   ### Consulta de la información en HTML
-Al acceder a la página `<URIServicioWeb>` mediante una petición de tipo GET se recibirá un archivo html con un formulario.
+Al enviar una petición GET a la página `<URIServicioWeb>` se recibirá un archivo html con un formulario.
 
   Después de rellenar los campos de formulario y hacer clic en el botón enviar, el servicio web devolverá los datos solicitados, o si ha habido un error devolverá un html con la causa del mismo.
