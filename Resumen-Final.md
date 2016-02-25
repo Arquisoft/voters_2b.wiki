@@ -22,3 +22,19 @@ Se deben realizar peticiones de votantes con esta estructura `{"email": email, "
 
   ### Consulta de la información en HTML
 
+<h1>Login</h1>
+   <form action="validarse" method="post">
+ 	<table align="left">
+    	<tr> 
+    		<td align="right">Email: </td>
+	    	<td><input type="text" name="email" align="left" size="15"/></td>
+      	</tr>
+      	<tr> 
+    		<td align="right">Password: </td>
+	    	<td><input type="password" name="password" align="left" size="15"/></td>
+      	</tr>
+      	<tr> 
+	    	<td><input type="submit"  value="Send"/></td>
+      	</tr>
+      </table>
+  </form>
