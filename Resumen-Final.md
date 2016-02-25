@@ -11,5 +11,6 @@
 * Aviso de errores en formato JSON, excepto el caso en el que la petición haya sido en formulada en HTML.
 
   ## Consulta de la información en JSON
-
+Empleando una extensión web se podría consultar con:
+`{"email": email, "password": password}`
   ## Consulta de la información en HTML
