@@ -1,6 +1,4 @@
-`````
-***
-`````# Voters 2b
+# Voters 2b
 
 ## Lista de participantes
 * Sergio
