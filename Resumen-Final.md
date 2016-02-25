@@ -1,4 +1,4 @@
-# Resumen Final
+# Voters 2b
 
 ## Lista de participantes
 * Sergio
