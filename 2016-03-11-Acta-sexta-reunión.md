@@ -4,3 +4,7 @@
 * Sergio
 * Borja
 * Marcelo
+
+## Trabajo realizado
+* Acordado con el otro grupo será la estructura de la base de datos
+* Varias modificaciones en la arquitectura
